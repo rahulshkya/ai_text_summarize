@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+*.pyc
+*.mp4
+result/
+saved_summary_model/
+*.pt
+*.pth
+*.bin
+*.safetensors
